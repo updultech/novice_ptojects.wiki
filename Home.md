@@ -1,0 +1,2 @@
+> > > Welcome to the novice_ptojects wiki!  I am the person of Abdul karim Hakim from University for development studies Nyankpala campus 
+ and i completed salaga senior high school as the senior prefect of the academic year 2022/2023 
